@@ -1,6 +1,6 @@
 ## Hi there I'm Kurtuluş Hayta 👋
 
-I'm a 3rd-year **Computer Engineering Student** based in Türkiye, currently looking for a mandatory summer internship. I have a strong background in **.NET development** and **Data Science**, enriched by my Erasmus exchange experience at **AGH UST in Poland**.
+I'm a 4rd-year **Computer Engineering Student** based in Türkiye, currently looking for a mandatory summer internship. I have a strong background in **.NET development** and **Data Science**, enriched by my Erasmus exchange experience at **AGH UST in Poland**.
 
 - 🔭 I’m currently working on: **Advanced Web Applications with ASP.NET Core**
 - 🌱 I’m currently learning: **React.js & Azure Cloud & Deep Learning**

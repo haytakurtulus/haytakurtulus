@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36239936/README.md)
 ## Hi, I'm Kurtuluş 👋
 
 Senior Computer Engineering student at **Atatürk University** (Türkiye), with an Erasmus+ semester at **AGH University** (Kraków, Poland).
